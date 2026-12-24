@@ -1,8 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "/sWbtZNgSbs=",
+  "dgSpecHash": "h1Rvb66uU90=",
   "success": true,
   "projectFilePath": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\ConsoleApp1.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\thech\\.nuget\\packages\\naudio\\3.4.0\\naudio.3.4.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\naudio.core\\3.4.0\\naudio.core.3.4.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\naudio.extras\\3.1.0\\naudio.extras.3.1.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\naudio.midi\\3.4.0\\naudio.midi.3.4.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\naudio.wasapi\\3.4.0\\naudio.wasapi.3.4.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\naudio.winmm\\3.4.0\\naudio.winmm.3.4.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512",
+    "C:\\Users\\thech\\.nuget\\packages\\system.windows.extensions\\11.0.1\\system.windows.extensions.11.0.1.nupkg.sha512"
+  ],
   "logs": []
 }

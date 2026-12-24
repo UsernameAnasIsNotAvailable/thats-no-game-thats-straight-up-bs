@@ -3,11 +3,11 @@
 public class trash
 {
     //idfk anymore
-    (string, int)[] enemies = new (string, int)[5];
-    (string, int) player = ("Stupid player", 200);
-    int[] damagelvls = { 20, 40, 67, 80 };
-    Random dice = new Random();
-    void AddEnemies((string, int)[] names)
+    static (string, int)[] enemies = new (string, int)[5];
+    static (string, int) player = ("Stupid player", 200);
+    static int[] damagelvls = { 20, 40, 67, 80 };
+    static Random dice = new Random();
+    static void AddEnemies((string, int)[] names)
     {
         for (int i = 0; i < names.Length; i++)
         {
@@ -16,22 +16,21 @@ public class trash
             names.Append((e, 100));
         }
     }
-    (string, int) SpawnEnemy()
+    static (string, int) SpawnEnemy()
     {
         return enemies[dice.Next(enemies.Length - 1)];
     }
-    //int CalculateDamage(int attack, int defence) { return attack - defence; } //DONT USE "STAITC" KEYWORD IT RUINS STUFFds
-    int TakeDamage(int damage) { return player.Item2 -= damage; } //intended for user to write as "TakeDamage(CalculateDamage(attack,defence))"
-    int GiveDamage((string, int) enemy, int choice) { return enemy.Item2 -= damagelvls[choice - 1]; } //intended for user to write as "TakeDamage(CalculateDamage(attack,defence))"
-    int Heal() { return player.Item2 = Math.Min(100, player.Item2 += 20); }
-    bool is_alive() { return player.Item2 >= 0; }
-    bool won((string, int) enemy) { return enemy.Item2 >= 0; }
-    void status() { Console.WriteLine($"{player.Item1}: {player.Item2}"); }
-    public void game_Main()
+    //static int CalculateDamage(int attack, int defence) { return attack - defence; } //DONT USE "STAITC" KEYWORD IT RUINS STUFFds
+    static int TakeDamage(int damage) { return player.Item2 -= damage; } //intended for user to write as "TakeDamage(CalculateDamage(attack,defence))"
+    static int GiveDamage((string, int) enemy, int choice) { return enemy.Item2 -= damagelvls[choice - 1]; } //intended for user to write as "TakeDamage(CalculateDamage(attack,defence))"
+    static int Heal() { return player.Item2 = Math.Min(100, player.Item2 += 20); }
+    static bool is_alive() { return player.Item2 >= 0; }
+    static bool won((string, int) enemy) { return enemy.Item2 >= 0; }
+    static void status() { Console.WriteLine($"{player.Item1}: {player.Item2}"); }
+    public static void game_Main()
     {
         AddEnemies(enemies);
         Console.Clear();
-        peak.SMB1R();
         status();
         Console.WriteLine("Choose your attack:\n1. Attack\n2.Very Attack\n3. Domain Expansion\n4. [REDACTED]");
         int choice;
@@ -49,6 +48,11 @@ public class trash
             catch (FormatException) { Console.Write("Incorrect type, try again! "); trychoice(); }
         }
         trychoice();
+        (string, int) enemy = SpawnEnemy();
+        
+        Console.Clear();
+        Console.WriteLine($"You did {GiveDamage(SpawnEnemy(), choice)} damage!");
+        game_Main();
         //GiveDamage(SpawnEnemy(), CalculateDamage()); //what the FUCK am i doing
     }
 }

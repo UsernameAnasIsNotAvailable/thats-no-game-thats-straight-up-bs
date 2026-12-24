@@ -5,9 +5,25 @@
 
 internal class Program
 {
+    /*public static void test()
+    {
+        int number;
+        Console.WriteLine("Enter a number to store in variable \"number\"");
+        peak.tryint(out number);
+    }*///yyay iet work!!
     private static void Main(string[] args)
     {
-        Console.WriteLine("Ryan can i start ts over again pretty please??/?/?//?");
-        peak.SMB1R();
+        //Thread main = Thread.CurrentThread; //CurrentThread's are already running so there's no need to worry
+        //Thread smb1r = new Thread(peak.SMB1R);
+        //smb1r.Start();
+        //Console.WriteLine("Ryan can i start ts over again pretty please??/?/?//?");
+        //trash.game_Main();
+        while (true)
+        {
+            int ad = Convert.ToInt32(Console.ReadLine(),16);
+            int sr = Convert.ToInt32(Console.ReadLine(), 16);
+            peak.split_my_ADSR_values_pretty_please(ad, sr);
+        }
+        
     }
 }

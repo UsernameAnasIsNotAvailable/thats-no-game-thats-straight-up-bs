@@ -5,6 +5,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|c:\\users\\thech\\documents\\github\\thats-no-game-thats-straight-up-bs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|c:\\users\\thech\\documents\\github\\thats-no-game-thats-straight-up-bs\\trash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|solutionrelative:trash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|c:\\users\\thech\\documents\\github\\thats-no-game-thats-straight-up-bs\\very important code do not redeem- uhh i mean remove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78539D67-8E2E-4B41-BDCB-39ECC972D17F}|ConsoleApp1.csproj|solutionrelative:very important code do not redeem- uhh i mean remove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,10 +32,38 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T20:07:43.432Z",
               "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VERY IMPORTANT CODE DO NOT REDEEM- UHH I MEAN REMOVE.cs",
+              "DocumentMoniker": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\VERY IMPORTANT CODE DO NOT REDEEM- UHH I MEAN REMOVE.cs",
+              "RelativeDocumentMoniker": "VERY IMPORTANT CODE DO NOT REDEEM- UHH I MEAN REMOVE.cs",
+              "ToolTip": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\VERY IMPORTANT CODE DO NOT REDEEM- UHH I MEAN REMOVE.cs",
+              "RelativeToolTip": "VERY IMPORTANT CODE DO NOT REDEEM- UHH I MEAN REMOVE.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T01:07:09.764Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "trash.cs",
+              "DocumentMoniker": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\trash.cs",
+              "RelativeDocumentMoniker": "trash.cs",
+              "ToolTip": "C:\\Users\\thech\\Documents\\GitHub\\thats-no-game-thats-straight-up-bs\\trash.cs",
+              "RelativeToolTip": "trash.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T01:10:17.082Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
